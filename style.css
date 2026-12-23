@@ -850,3 +850,38 @@ a.floating-lozenge:hover img, a.floating-lozenge:focus img {
   height: auto;
   display: block;
 }
+
+/* the /news/ archive */
+.news-item {
+  padding-bottom: 1.5em;
+  border-bottom: solid 1px #eee;
+}
+.old-link {
+  border-bottom: dotted 1px #aaa;
+}
+.lost-photo {
+  float: right;
+  margin: 0 0 1em 1em;
+  padding: 2.5em 1.5em;
+  border: dashed 1px #bbb;
+  color: #767676;
+  font-size: 0.8em;
+}
+.main img.news-photo {
+  float: right;
+  width: auto;
+  max-width: min(50%, 240px);
+  height: auto;
+  margin: 0 0 1em 1em;
+  padding: 0;
+  border: solid 1px #000;
+}
+.news-item::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+.main p:has(> .news-photo),
+.main p:has(> .lost-photo) {
+  clear: both;
+}
