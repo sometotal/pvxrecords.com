@@ -10,6 +10,8 @@ The site is plain static HTML and CSS, with no build step:
 - `records/`: the full records list
 - `artists/`: the artists list, plus a page per artist (`artists/bearhawk/` and so on)
 - `history/`, `contact/`: the other pages
+- `blog/`: read-only archive of the pVx bLog (2004 to 2006), in its original look. It has its own stylesheet, `blog/styles-site.css`
+- `news/`: read-only archive of the label's news blog (2006 to 2007)
 - `404.html`: the not-found page
 - `style.css`: all the styles
 - `fonts/`, `images/favicons/`: assets
