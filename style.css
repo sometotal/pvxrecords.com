@@ -867,3 +867,21 @@ a.floating-lozenge:hover img, a.floating-lozenge:focus img {
   color: #767676;
   font-size: 0.8em;
 }
+.main img.news-photo {
+  float: right;
+  width: auto;
+  max-width: min(50%, 240px);
+  height: auto;
+  margin: 0 0 1em 1em;
+  padding: 0;
+  border: solid 1px #000;
+}
+.news-item::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+.main p:has(> .news-photo),
+.main p:has(> .lost-photo) {
+  clear: both;
+}
